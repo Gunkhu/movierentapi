@@ -14,7 +14,7 @@ router.get('/users/:id', [verifyToken], UserController.show)
 router.put('/users/:id/password', [verifyToken], UserController.updatePassword)
 router.delete('/users/:id', [verifyToken], UserController.destroy)
 
-router.get('/movies', MovieController.index);
+router.get('/movies',[verifyToken], MovieController.index);
 router.get('/movies/:id', MovieController.show);
 router.post('/movies',[verifyToken], MovieController.store);
 router.put('/movies/:id', MovieController.update);
